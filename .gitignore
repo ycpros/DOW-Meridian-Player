@@ -1,0 +1,23 @@
+# 本地运行和解压目录
+run/
+player/
+*.log
+*.pdb
+
+# 开发环境产物
+node_modules/
+build/
+dist/
+.vscode/
+.idea/
+
+# 视频和音频不进入公开展示仓库
+video/
+*.mp4
+*.mov
+*.wav
+*.mkv
+
+# 本地系统文件
+.DS_Store
+Thumbs.db
